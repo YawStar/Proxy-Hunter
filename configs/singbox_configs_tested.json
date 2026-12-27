@@ -149,6 +149,7 @@
                 "🇩🇪 273 - DE - VLESS/REALITY/PBK/SID/VISION/UTLS - 52014",
                 "🇸🇬 288 - SG - VLESS/REALITY/PBK/SID/UTLS - 21001",
                 "🇧🇬 285 - BG - VLESS/REALITY/PBK/SID/VISION/UTLS - 443",
+                "🇩🇪 339 - DE - VLESS/WS - 80",
                 "🇩🇪 355 - DE - VLESS - 49313",
                 "🇺🇸 397 - US - VLESS/RAW/REALITY/PBK/SID/VISION/UTLS - 443",
                 "🇺🇸 398 - US - VLESS/RAW/REALITY/PBK/SID/VISION/UTLS - 443",
@@ -272,7 +273,6 @@
                 "🇺🇸 6 - US - VMess/TLS - 11371",
                 "🇬🇧 7 - GB - VMess/TLS - 1270",
                 "🇨🇿 8 - CZ - VMess/TLS - 11371",
-                "🇬🇧 10 - GB - VMess/WS - 80",
                 "🇺🇸 11 - US - VMess/TLS - 1270",
                 "🇭🇺 12 - HU - VMess/TLS - 1270",
                 "🇧🇪 13 - BE - VMess/TLS - 11371",
@@ -409,6 +409,7 @@
                 "🇩🇪 273 - DE - VLESS/REALITY/PBK/SID/VISION/UTLS - 52014",
                 "🇸🇬 288 - SG - VLESS/REALITY/PBK/SID/UTLS - 21001",
                 "🇧🇬 285 - BG - VLESS/REALITY/PBK/SID/VISION/UTLS - 443",
+                "🇩🇪 339 - DE - VLESS/WS - 80",
                 "🇩🇪 355 - DE - VLESS - 49313",
                 "🇺🇸 397 - US - VLESS/RAW/REALITY/PBK/SID/VISION/UTLS - 443",
                 "🇺🇸 398 - US - VLESS/RAW/REALITY/PBK/SID/VISION/UTLS - 443",
@@ -532,7 +533,6 @@
                 "🇺🇸 6 - US - VMess/TLS - 11371",
                 "🇬🇧 7 - GB - VMess/TLS - 1270",
                 "🇨🇿 8 - CZ - VMess/TLS - 11371",
-                "🇬🇧 10 - GB - VMess/WS - 80",
                 "🇺🇸 11 - US - VMess/TLS - 1270",
                 "🇭🇺 12 - HU - VMess/TLS - 1270",
                 "🇧🇪 13 - BE - VMess/TLS - 11371",
@@ -1665,6 +1665,24 @@
                 }
             },
             "transport": {}
+        },
+        {
+            "type": "vless",
+            "tag": "🇩🇪 339 - DE - VLESS/WS - 80",
+            "server": "ov-germany1.09vpn.com",
+            "server_port": 80,
+            "uuid": "7d74eae4-8a06-4306-a923-ad686f30bf26",
+            "flow": "",
+            "tls": {
+                "enabled": false
+            },
+            "transport": {
+                "type": "ws",
+                "path": "/vless/",
+                "headers": {
+                    "Host": "OV-Germany1.09vpn.com"
+                }
+            }
         },
         {
             "type": "vless",
@@ -2860,25 +2878,6 @@
                     "enabled": true,
                     "fingerprint": ""
                 }
-            }
-        },
-        {
-            "type": "vmess",
-            "tag": "🇬🇧 10 - GB - VMess/WS - 80",
-            "server": "57.129.132.223",
-            "server_port": 80,
-            "uuid": "a25cbf11-2908-4a1b-a3a8-9a571777dca3",
-            "security": "none",
-            "alter_id": 0,
-            "transport": {
-                "type": "ws",
-                "path": "/vmess/",
-                "headers": {
-                    "Host": "google.com"
-                }
-            },
-            "tls": {
-                "enabled": false
             }
         },
         {
