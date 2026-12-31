@@ -140,13 +140,13 @@
                 "🇳🇱 274 - NL - SS/AEAD - 8080",
                 "🇳🇱 275 - NL - SS/AEAD - 8080",
                 "🇪🇸 284 - ES - SS/AEAD - 443",
-                "🇯🇵 525 - JP - SS/AEAD - 5555",
                 "🇯🇵 527 - JP - SS/AEAD - 5555",
                 "🇯🇵 524 - JP - SS/AEAD - 5555",
                 "🇯🇵 532 - JP - SS/AEAD - 5555",
                 "🇯🇵 529 - JP - SS/AEAD - 5555",
                 "🇯🇵 533 - JP - SS/AEAD - 5555",
                 "🇯🇵 536 - JP - SS/AEAD - 5555",
+                "🇯🇵 537 - JP - SS/AEAD - 5555",
                 "🇯🇵 538 - JP - SS/AEAD - 5555",
                 "🇯🇵 540 - JP - SS/AEAD - 5555",
                 "🇯🇵 541 - JP - SS/AEAD - 5555",
@@ -348,6 +348,7 @@
                 "🇩🇪 351 - DE - VLESS/WS/TLS/UTLS - 443",
                 "🇮🇪 421 - IE - VLESS/WS/TLS - 443",
                 "🇮🇪 422 - IE - VLESS/WS/TLS/UTLS - 443",
+                "🇺🇸 445 - US - VLESS/RAW/REALITY/PBK/SID/VISION/UTLS - 443",
                 "🇺🇸 446 - US - VLESS/RAW/REALITY/PBK/SID/VISION/UTLS - 443",
                 "🇩🇪 458 - DE - VLESS/REALITY/PBK/SID/VISION - 443",
                 "🇬🇧 525 - GB - VLESS/REALITY/PBK/SID/VISION - 443",
@@ -461,13 +462,13 @@
                 "🇳🇱 274 - NL - SS/AEAD - 8080",
                 "🇳🇱 275 - NL - SS/AEAD - 8080",
                 "🇪🇸 284 - ES - SS/AEAD - 443",
-                "🇯🇵 525 - JP - SS/AEAD - 5555",
                 "🇯🇵 527 - JP - SS/AEAD - 5555",
                 "🇯🇵 524 - JP - SS/AEAD - 5555",
                 "🇯🇵 532 - JP - SS/AEAD - 5555",
                 "🇯🇵 529 - JP - SS/AEAD - 5555",
                 "🇯🇵 533 - JP - SS/AEAD - 5555",
                 "🇯🇵 536 - JP - SS/AEAD - 5555",
+                "🇯🇵 537 - JP - SS/AEAD - 5555",
                 "🇯🇵 538 - JP - SS/AEAD - 5555",
                 "🇯🇵 540 - JP - SS/AEAD - 5555",
                 "🇯🇵 541 - JP - SS/AEAD - 5555",
@@ -669,6 +670,7 @@
                 "🇩🇪 351 - DE - VLESS/WS/TLS/UTLS - 443",
                 "🇮🇪 421 - IE - VLESS/WS/TLS - 443",
                 "🇮🇪 422 - IE - VLESS/WS/TLS/UTLS - 443",
+                "🇺🇸 445 - US - VLESS/RAW/REALITY/PBK/SID/VISION/UTLS - 443",
                 "🇺🇸 446 - US - VLESS/RAW/REALITY/PBK/SID/VISION/UTLS - 443",
                 "🇩🇪 458 - DE - VLESS/REALITY/PBK/SID/VISION - 443",
                 "🇬🇧 525 - GB - VLESS/REALITY/PBK/SID/VISION - 443",
@@ -1044,14 +1046,6 @@
         },
         {
             "type": "shadowsocks",
-            "tag": "🇯🇵 525 - JP - SS/AEAD - 5555",
-            "server": "47.74.27.11",
-            "server_port": 5555,
-            "method": "aes-256-gcm",
-            "password": "123456"
-        },
-        {
-            "type": "shadowsocks",
             "tag": "🇯🇵 527 - JP - SS/AEAD - 5555",
             "server": "47.74.9.21",
             "server_port": 5555,
@@ -1094,6 +1088,14 @@
             "type": "shadowsocks",
             "tag": "🇯🇵 536 - JP - SS/AEAD - 5555",
             "server": "8.209.236.2",
+            "server_port": 5555,
+            "method": "aes-256-gcm",
+            "password": "123456"
+        },
+        {
+            "type": "shadowsocks",
+            "tag": "🇯🇵 537 - JP - SS/AEAD - 5555",
+            "server": "8.209.249.190",
             "server_port": 5555,
             "method": "aes-256-gcm",
             "password": "123456"
@@ -3444,6 +3446,28 @@
                     "Host": "aws23-5f99.ir-learn.com"
                 }
             }
+        },
+        {
+            "type": "vless",
+            "tag": "🇺🇸 445 - US - VLESS/RAW/REALITY/PBK/SID/VISION/UTLS - 443",
+            "server": "47.251.108.158",
+            "server_port": 443,
+            "uuid": "975fc322-6e38-434b-a53c-d39fed49b9a9",
+            "flow": "xtls-rprx-vision",
+            "tls": {
+                "enabled": true,
+                "server_name": "www.cloudflare.com",
+                "reality": {
+                    "enabled": true,
+                    "public_key": "SmgYcFIvvFXW3xh4gvGhIJuQsaZvWkAylcjB6TEddEs",
+                    "short_id": "896f52ba2cfca903"
+                },
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "chrome"
+                }
+            },
+            "transport": {}
         },
         {
             "type": "vless",
